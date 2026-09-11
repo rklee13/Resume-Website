@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robert Lee | Resume</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <div class="top-controls">
+        <div class="theme-controls">
+            <label class="theme-switch">
+                <input class="theme-toggle" type="checkbox" aria-label="Toggle dark mode">
+                <span class="theme-slider" aria-hidden="true">
+                    <span class="theme-mode-icon theme-mode-icon-sun">&#x2600;</span>
+                    <span class="theme-mode-icon theme-mode-icon-moon">&#x263E;</span>
+                </span>
+            </label>
+        </div>
+        <a href="assets/resume.pdf" target="_blank">Download Resume</a>
+    </div>
+
+    <main class="resume">
+        <header>
+            <div class="header-content">
+                <img class="profile-picture" src="assets/images/profile_pic.jpg" alt="Portrait of Robert Lee">
+                <div>
+                    <h1>Robert Lee</h1>
+                    <p class="bio">Software developer with experience in full stack development and EMR systems.</p>
+                    <div class="contact-menu-wrapper">
+                        <button class="contact-link email-trigger" aria-haspopup="true" aria-expanded="false"
+                            title="Email Robert Lee">
+                            <img class="contact-icon email-icon" src="assets/images/email.svg" alt="Email Robert Lee">
+                        </button>
+
+                        <div class="contact-dropdown hidden" role="menu">
+                            <button role="menuitem" class="menu-action" onclick="copyEmail('rk.lee13@gmail.com', this)">
+                                <span class="icon">📋</span> Copy Email Address
+                            </button>
+                            <a role="menuitem" class="menu-action" href="https://gmail.com" target="_blank"
+                                rel="noopener">
+                                <span class="icon">🌐</span> Open in Gmail (Web)
+                            </a>
+                            <a role="menuitem" class="menu-action" href="mailto:rk.lee13@gmail.com">
+                                <span class="icon">💻</span> Open Default Email App
+                            </a>
+                        </div>
+                    </div>
+                    <a class="contact-link" href="https://www.github.com/rklee13" target="_blank">
+                        <img class="contact-icon github-icon icon-light" src="assets/images/GitHub_Invertocat_Black.png"
+                            alt="Robert Lee on GitHub" title="GitHub Profile">
+                        <img class="contact-icon github-icon icon-dark" src="assets/images/GitHub_Invertocat_White.png"
+                            alt="" aria-hidden="true">
+                    </a>
+                    <a class="contact-link" href="https://www.linkedin.com/in/robert-lee-3b2728ab" target="_blank">
+                        <img class="contact-icon linkedin-icon icon-light" src="assets/images/InBug-Black.png"
+                            alt="Robert Lee on LinkedIn" title="LinkedIn Profile">
+                        <img class="contact-icon linkedin-icon icon-dark" src="assets/images/InBug-White.png" alt=""
+                            aria-hidden="true">
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Results-driven software engineer with 5+ years of experience in full-stack development and 8 years in EMR
+                development.</p>
+        </section>
+
+        <section>
+            <h2>Skills & Qualifications</h2>
+            <ul class="skills-list">
+                <li>5+ years of experience with frontend & back-end development</li>
+                <li>8 years of experience in EMR development</li>
+                <li>Experience in API & Database Design</li>
+                <li>Proficient in TypeScript, C#, and React</li>
+                <li>Strong Communication and Teamwork Skills</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tech Stack</h2>
+            <div class="tech-stack-grid">
+                <article class="tech-stack-card">
+                    <h3>Frontend</h3>
+                    <p>TypeScript, JavaScript, React, HTML, CSS</p>
+                </article>
+                <article class="tech-stack-card">
+                    <h3>Backend</h3>
+                    <p>C#, .NET, Node.js, REST APIs</p>
+                </article>
+                <article class="tech-stack-card">
+                    <h3>Database</h3>
+                    <p>SQL Server, Database Design</p>
+                </article>
+                <article class="tech-stack-card">
+                    <h3>Tools & Practices</h3>
+                    <p>Git, Automated Testing, Agile Development</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <article class="entry">
+                <h3>Software Developer — Epic Systems</h3>
+                <p class="meta">Verona, WI · Jan 2018 – Jan 2026</p>
+                <ul>
+                    <li>Contributed to two team-wide application migration projects, modernizing legacy systems to
+                        improve maintainability and performance by 20%</li>
+                    <li>Worked on many international customer requests to meet regulatory requirements on strict
+                        timelines.</li>
+                    <li>Developed reusable framework to allow international customers to configure their regulatory
+                        settings, saving future development time.</li>
+                    <li>Resolved a wide range of quality issues, from minor UX styling updates to critical,
+                        high-priority customer site crashes under tight deadlines.</li>
+                </ul>
+            </article>
+            <article class="entry">
+                <h3>System Test Engineer Intern — Raytheon</h3>
+                <p class="meta">Tucson, AZ · May 2016 – July 2016</p>
+                <ul>
+                    <li>Developed electrical interconnects and dimension schematic for testing equipments</li>
+                    <li>Tested and repaired equipment for electrical failures.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <article class="entry">
+                <h3>Digital Resume Website</h3>
+                <p class="meta">Personal Project</p>
+                <ul>
+                    <li>Built a responsive resume website with a persistent light and dark mode theme toggle.</li>
+                    <li>Created a structured, accessible presentation for professional experience, skills, and
+                        education.</li>
+                </ul>
+                <h3>Inventory Management System</h3>
+                <p class="meta">Personal Project</p>
+                <ul>
+                    <li>Built a responsive inventory management system website that allows users to track and manage
+                        their inventory.</li>
+                    <li>Implemented a user-friendly interface for adding, editing, and deleting inventory items.</li>
+                    <li>Created account creation and login functionality for user authentication.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="entry">
+                <h3>Masters of Science in Computer Engineering — Georgia Institute of Technology</h3>
+                <p class="meta">Atlanta, GA · Jan 2013 - May 2017</p>
+            </div>
+            <div class="entry">
+                <h3>Bachelors of Computer Engineering (Transferred) — Boston University</h3>
+                <p class="meta">Boston, MA · Aug 2012 - Jan 2013</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/emailSmartHandling.js"></script>
+</body>
+
+</html>
